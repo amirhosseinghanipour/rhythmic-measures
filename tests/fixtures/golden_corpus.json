@@ -1,0 +1,10 @@
+{
+  "n_utterances": 2592,
+  "n_talkers": 24,
+  "n_duration_predictors": 59,
+  "n_intensity_predictors": 10,
+  "n_mfcc_only_predictors": 39,
+  "utterances_per_talker_min": 108,
+  "utterances_per_talker_max": 108,
+  "utterance_key_digest_sha256": "dfe67b429d3a885283cafbd8bc1b5b6f2102d232f023ed5dc46427c2da247451"
+}
