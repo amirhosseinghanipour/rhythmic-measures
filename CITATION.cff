@@ -6,7 +6,7 @@ date-released: 2026-05-23
 authors:
   - family-names: Asadi
     given-names: Homa
-  - family-names: Ghanipour Amirhande
+  - family-names: Ghanipour Amirhandeh
     given-names: Amirhossein
 license: MIT
 repository-code: "https://github.com/amirhosseinghanipour/rhythmic-measures"
@@ -20,5 +20,5 @@ preferred-citation:
   authors:
     - family-names: Asadi
       given-names: Homa
-    - family-names: Ghanipour Amirhande
+    - family-names: Ghanipour Amirhandeh
       given-names: Amirhossein
