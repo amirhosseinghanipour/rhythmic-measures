@@ -2,7 +2,7 @@
 
 Reproducibility code for rhythmic measures in Persian read speech
 
-**Authors:** Homa Asadi, Amirhossein Ghanipour Amirhande  
+**Authors:** Homa Asadi, Amirhossein Ghanipour Amirhandeh  
 **Repository:** https://github.com/amirhosseinghanipour/rhythmic-measures
 
 **Tested with:** Python 3.10–3.13. See `requirements.txt` for a pinned dependency stack.
