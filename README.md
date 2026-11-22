@@ -54,7 +54,30 @@ Writes files in `outputs/quickcheck/`:
 - `fig01_talker_stratification_durational_rhythm.png`
 - `fig01_talker_stratification_mfcc_static_delta_double_delta.png`
 
-## Reproduce manuscript outputs
+## Reproduce the balanced speaker-identification analysis
+
+The final analysis compares MFCC alone and MFCC with duration, intensity, or
+both. It retains one row per byte-identical WAV (the first utterance key),
+keeps each speaker's repetitions of a sentence in the same fold, and selects
+ten duration predictors within each training partition. All conditions use the
+same held-out recordings and the same training procedure.
+
+After installing the pinned dependencies, install PyTorch 2.8.0 for this
+run. The manuscript analysis used Python 3.12.14 and PyTorch 2.8.0 on CPU.
+
+```sh
+python -m pip install torch==2.8.0
+python scripts/reproduce_balanced_analysis.py --data /path/to/feature-exports --audio /path/to/wavs --out outputs/balanced
+```
+
+The data directory must contain `duration.csv`, `intensity.csv`, and
+`mfcc.csv`. WAV names must match the utterance keys in those files plus
+`.wav`. The output directory must be new. It receives the audio deduplication
+log, paired predictions, fold and pooled scores, feature selections, tuning
+results, six pairwise comparisons, and the accuracy figure. McNemar and both
+sensitivity analyses use separate Holm corrections across the six contrasts.
+
+## Reproduce the original exploratory outputs
 
 ```powershell
 $env:RHYTHMIC_MEASURES_DEVICE = "cpu"   # recommended for exact DNN reproduction
